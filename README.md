@@ -1,4 +1,4 @@
-# 👋 Olá, eu sou o Gabriel Sarmento Visconti!
+# 👋 Olá, eu sou Gabriel Sarmento Visconti!
 
 🎓 **Tecnólogo em Análise e Desenvolvimento de Sistemas** (Cruzeiro do Sul) e **Técnico em Administração** (ETEC Parque da Juventude)  
 💼 Estagiário de TI na **Secretaria da Educação de Guarulhos** (Suporte Técnico, Redes e Projetos Web)  

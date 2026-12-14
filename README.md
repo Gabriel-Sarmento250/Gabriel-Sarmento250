@@ -1,9 +1,10 @@
 # 👋 Olá, eu sou o Gabriel Sarmento Visconti!
 
-🎓 Estudante de **Análise e Desenvolvimento de Sistemas** (Cruzeiro do Sul)  
+🎓 **Tecnólogo em Análise e Desenvolvimento de Sistemas** (Cruzeiro do Sul) e **Técnico em Administração** (ETEC Parque da Juventude)  
+💼 Estagiário de TI na **Secretaria da Educação de Guarulhos** (Suporte Técnico, Redes e Projetos Web)  
 📍 Guarulhos, SP — Brasil  
-💻 Foco em **desenvolvimento mobile, web e banco de dados**  
-🚀 Buscando oportunidade de **Estágio ou Trainee em TI**
+💻 Foco em **desenvolvimento mobile (React Native/Expo), web (Python/Flask) e banco de dados (SQL)**  
+🚀 Buscando oportunidade de **Trainee ou Vaga Efetiva em TI**
 
 ---
 

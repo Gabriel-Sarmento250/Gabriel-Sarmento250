@@ -33,6 +33,28 @@
 
 ---
 
+## 💼 Experiência
+
+**Estagiário de Tecnologia em Redes e Computadores**  
+*Secretaria da Educação de Guarulhos — Departamento de Tecnologia da Informação Educativa*
+
+- Suporte técnico a usuários (sistemas, internet, senhas e procedimentos internos)
+- Manutenção remota e suporte a softwares, impressoras e e-mails corporativos
+- Monitoramento de conectividade de rede e encaminhamento de chamados
+- Apoio na gestão de contratos e compras de equipamentos de TI
+- Controle de patrimônio e almoxarifado
+- Programação de sites institucionais com HTML, CSS e Python (Divisão de Projetos e Sistemas)
+
+---
+
+## 🎓 Formação e cursos
+
+- **Análise e Desenvolvimento de Sistemas (Tecnólogo)** — Universidade Cruzeiro do Sul
+- **Técnico em Administração** — ETEC Parque da Juventude
+- **Cursos Fundação Bradesco:** Python, Administrando/Implementando Banco de Dados, Power BI, AI-900 (IA no Azure), Segurança em TI, Excel 2016, entre outros
+
+---
+
 ## 📊 Estatísticas do GitHub
 
 ![Gabriel's GitHub stats](https://github-readme-stats.vercel.app/api?username=Gabriel-Sarmento250&show_icons=true&theme=default)
